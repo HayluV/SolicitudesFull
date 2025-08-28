@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Solicitud.Abstractions/1.0.0": {
+        "dependencies": {
+          "Solicitud.DTO": "1.0.0"
+        },
+        "runtime": {
+          "Solicitud.Abstractions.dll": {}
+        }
+      },
+      "Solicitud.DTO/1.0.0": {
+        "runtime": {
+          "Solicitud.DTO.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Solicitud.Abstractions/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Solicitud.DTO/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

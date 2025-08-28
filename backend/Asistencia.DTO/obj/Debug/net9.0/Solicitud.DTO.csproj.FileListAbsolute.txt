@@ -1,0 +1,11 @@
+E:\prueba\Asistencia.DTO\bin\Debug\net9.0\Solicitud.DTO.deps.json
+E:\prueba\Asistencia.DTO\bin\Debug\net9.0\Solicitud.DTO.dll
+E:\prueba\Asistencia.DTO\bin\Debug\net9.0\Solicitud.DTO.pdb
+E:\prueba\Asistencia.DTO\obj\Debug\net9.0\Solicitud.DTO.GeneratedMSBuildEditorConfig.editorconfig
+E:\prueba\Asistencia.DTO\obj\Debug\net9.0\Solicitud.DTO.AssemblyInfoInputs.cache
+E:\prueba\Asistencia.DTO\obj\Debug\net9.0\Solicitud.DTO.AssemblyInfo.cs
+E:\prueba\Asistencia.DTO\obj\Debug\net9.0\Solicitud.DTO.csproj.CoreCompileInputs.cache
+E:\prueba\Asistencia.DTO\obj\Debug\net9.0\Solicitud.DTO.dll
+E:\prueba\Asistencia.DTO\obj\Debug\net9.0\refint\Solicitud.DTO.dll
+E:\prueba\Asistencia.DTO\obj\Debug\net9.0\Solicitud.DTO.pdb
+E:\prueba\Asistencia.DTO\obj\Debug\net9.0\ref\Solicitud.DTO.dll

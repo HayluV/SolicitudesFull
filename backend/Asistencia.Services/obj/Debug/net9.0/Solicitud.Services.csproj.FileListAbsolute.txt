@@ -1,0 +1,17 @@
+E:\prueba\Asistencia.Services\bin\Debug\net9.0\Solicitud.Services.deps.json
+E:\prueba\Asistencia.Services\bin\Debug\net9.0\Solicitud.Services.dll
+E:\prueba\Asistencia.Services\bin\Debug\net9.0\Solicitud.Services.pdb
+E:\prueba\Asistencia.Services\bin\Debug\net9.0\Solicitud.Abstractions.dll
+E:\prueba\Asistencia.Services\bin\Debug\net9.0\Solicitud.DTO.dll
+E:\prueba\Asistencia.Services\bin\Debug\net9.0\Solicitud.Abstractions.pdb
+E:\prueba\Asistencia.Services\bin\Debug\net9.0\Solicitud.DTO.pdb
+E:\prueba\Asistencia.Services\obj\Debug\net9.0\Solicitud.Services.csproj.AssemblyReference.cache
+E:\prueba\Asistencia.Services\obj\Debug\net9.0\Solicitud.Services.GeneratedMSBuildEditorConfig.editorconfig
+E:\prueba\Asistencia.Services\obj\Debug\net9.0\Solicitud.Services.AssemblyInfoInputs.cache
+E:\prueba\Asistencia.Services\obj\Debug\net9.0\Solicitud.Services.AssemblyInfo.cs
+E:\prueba\Asistencia.Services\obj\Debug\net9.0\Solicitud.Services.csproj.CoreCompileInputs.cache
+E:\prueba\Asistencia.Services\obj\Debug\net9.0\Solicitu.3AD554BB.Up2Date
+E:\prueba\Asistencia.Services\obj\Debug\net9.0\Solicitud.Services.dll
+E:\prueba\Asistencia.Services\obj\Debug\net9.0\refint\Solicitud.Services.dll
+E:\prueba\Asistencia.Services\obj\Debug\net9.0\Solicitud.Services.pdb
+E:\prueba\Asistencia.Services\obj\Debug\net9.0\ref\Solicitud.Services.dll

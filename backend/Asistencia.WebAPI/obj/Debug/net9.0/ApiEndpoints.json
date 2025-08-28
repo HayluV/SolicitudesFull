@@ -1,0 +1,117 @@
+[
+  {
+    "ContainingType": "Solicitud.WebAPI.Controllers.HistorialController",
+    "Method": "SpLista",
+    "RelativePath": "Historial/SpList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Solicitud.WebAPI.Controllers.SolicitudController",
+    "Method": "SpInserta",
+    "RelativePath": "Solicitud/SpCreate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Solicitud.DTO.Solicitud.SolicitudRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Solicitud.WebAPI.Controllers.SolicitudController",
+    "Method": "SpElimina",
+    "RelativePath": "Solicitud/SpDelete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idSolicitud",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "idUser",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "motivo",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Solicitud.WebAPI.Controllers.SolicitudController",
+    "Method": "SpLista",
+    "RelativePath": "Solicitud/SpList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Solicitud.WebAPI.Controllers.SolicitudController",
+    "Method": "SpUpdateSolicitud",
+    "RelativePath": "Solicitud/SpUpdate",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idSolicitud",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "request",
+        "Type": "Solicitud.DTO.Solicitud.SolicitudRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Solicitud.WebAPI.Controllers.UsuarioController",
+    "Method": "SpInserta",
+    "RelativePath": "Usuario/SpCreate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Solicitud.DTO.Usuario.UsuarioRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Solicitud.WebAPI.Controllers.UsuarioController",
+    "Method": "SpAutenticar",
+    "RelativePath": "Usuario/SpLogin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Solicitud.DTO.Usuario.AutenticarRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

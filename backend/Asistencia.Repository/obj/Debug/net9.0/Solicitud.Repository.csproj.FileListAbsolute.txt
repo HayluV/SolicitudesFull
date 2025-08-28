@@ -1,0 +1,17 @@
+E:\prueba\Asistencia.Repository\bin\Debug\net9.0\Solicitud.Repository.deps.json
+E:\prueba\Asistencia.Repository\bin\Debug\net9.0\Solicitud.Repository.dll
+E:\prueba\Asistencia.Repository\bin\Debug\net9.0\Solicitud.Repository.pdb
+E:\prueba\Asistencia.Repository\bin\Debug\net9.0\Solicitud.Abstractions.dll
+E:\prueba\Asistencia.Repository\bin\Debug\net9.0\Solicitud.DTO.dll
+E:\prueba\Asistencia.Repository\bin\Debug\net9.0\Solicitud.Abstractions.pdb
+E:\prueba\Asistencia.Repository\bin\Debug\net9.0\Solicitud.DTO.pdb
+E:\prueba\Asistencia.Repository\obj\Debug\net9.0\Solicitud.Repository.csproj.AssemblyReference.cache
+E:\prueba\Asistencia.Repository\obj\Debug\net9.0\Solicitud.Repository.GeneratedMSBuildEditorConfig.editorconfig
+E:\prueba\Asistencia.Repository\obj\Debug\net9.0\Solicitud.Repository.AssemblyInfoInputs.cache
+E:\prueba\Asistencia.Repository\obj\Debug\net9.0\Solicitud.Repository.AssemblyInfo.cs
+E:\prueba\Asistencia.Repository\obj\Debug\net9.0\Solicitud.Repository.csproj.CoreCompileInputs.cache
+E:\prueba\Asistencia.Repository\obj\Debug\net9.0\Solicitu.5AD3B352.Up2Date
+E:\prueba\Asistencia.Repository\obj\Debug\net9.0\Solicitud.Repository.dll
+E:\prueba\Asistencia.Repository\obj\Debug\net9.0\refint\Solicitud.Repository.dll
+E:\prueba\Asistencia.Repository\obj\Debug\net9.0\Solicitud.Repository.pdb
+E:\prueba\Asistencia.Repository\obj\Debug\net9.0\ref\Solicitud.Repository.dll

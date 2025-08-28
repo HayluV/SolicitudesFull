@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="9.0.8" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.8" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.8" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Asistencia.Abstractions\Solicitud.Abstractions.csproj" />
+    <ProjectReference Include="..\Asistencia.Application\Solicitud.Application.csproj" />
+    <ProjectReference Include="..\Asistencia.DTO\Solicitud.DTO.csproj" />
+    <ProjectReference Include="..\Asistencia.Repository\Solicitud.Repository.csproj" />
+    <ProjectReference Include="..\Asistencia.Services\Solicitud.Services.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,15 @@
+E:\prueba\Asistencia.Abstractions\bin\Debug\net9.0\Solicitud.Abstractions.deps.json
+E:\prueba\Asistencia.Abstractions\bin\Debug\net9.0\Solicitud.Abstractions.dll
+E:\prueba\Asistencia.Abstractions\bin\Debug\net9.0\Solicitud.Abstractions.pdb
+E:\prueba\Asistencia.Abstractions\bin\Debug\net9.0\Solicitud.DTO.dll
+E:\prueba\Asistencia.Abstractions\bin\Debug\net9.0\Solicitud.DTO.pdb
+E:\prueba\Asistencia.Abstractions\obj\Debug\net9.0\Solicitud.Abstractions.csproj.AssemblyReference.cache
+E:\prueba\Asistencia.Abstractions\obj\Debug\net9.0\Solicitud.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+E:\prueba\Asistencia.Abstractions\obj\Debug\net9.0\Solicitud.Abstractions.AssemblyInfoInputs.cache
+E:\prueba\Asistencia.Abstractions\obj\Debug\net9.0\Solicitud.Abstractions.AssemblyInfo.cs
+E:\prueba\Asistencia.Abstractions\obj\Debug\net9.0\Solicitud.Abstractions.csproj.CoreCompileInputs.cache
+E:\prueba\Asistencia.Abstractions\obj\Debug\net9.0\Solicitu.32F7BEA3.Up2Date
+E:\prueba\Asistencia.Abstractions\obj\Debug\net9.0\Solicitud.Abstractions.dll
+E:\prueba\Asistencia.Abstractions\obj\Debug\net9.0\refint\Solicitud.Abstractions.dll
+E:\prueba\Asistencia.Abstractions\obj\Debug\net9.0\Solicitud.Abstractions.pdb
+E:\prueba\Asistencia.Abstractions\obj\Debug\net9.0\ref\Solicitud.Abstractions.dll

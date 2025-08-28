@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\prueba\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5230096A-C2AB-46B2-8C41-808FE6D6583F}|Asistencia.DTO\\Solicitud.DTO.csproj|e:\\prueba\\asistencia.dto\\solicitud\\solicitudresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5230096A-C2AB-46B2-8C41-808FE6D6583F}|Asistencia.DTO\\Solicitud.DTO.csproj|solutionrelative:asistencia.dto\\solicitud\\solicitudresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5230096A-C2AB-46B2-8C41-808FE6D6583F}|Asistencia.DTO\\Solicitud.DTO.csproj|e:\\prueba\\asistencia.dto\\historial\\historialrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5230096A-C2AB-46B2-8C41-808FE6D6583F}|Asistencia.DTO\\Solicitud.DTO.csproj|solutionrelative:asistencia.dto\\historial\\historialrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5230096A-C2AB-46B2-8C41-808FE6D6583F}|Asistencia.DTO\\Solicitud.DTO.csproj|e:\\prueba\\asistencia.dto\\historial\\historialresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5230096A-C2AB-46B2-8C41-808FE6D6583F}|Asistencia.DTO\\Solicitud.DTO.csproj|solutionrelative:asistencia.dto\\historial\\historialresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA22F5-85CE-4A0A-AA46-F292FA4E1548}|Asistencia.Repository\\Solicitud.Repository.csproj|e:\\prueba\\asistencia.repository\\solicitud\\solicitudrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA22F5-85CE-4A0A-AA46-F292FA4E1548}|Asistencia.Repository\\Solicitud.Repository.csproj|solutionrelative:asistencia.repository\\solicitud\\solicitudrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{214414F8-CECE-4F6F-86E8-D13EF475E6C8}|Asistencia.Services\\Solicitud.Services.csproj|e:\\prueba\\asistencia.services\\historial\\historialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{214414F8-CECE-4F6F-86E8-D13EF475E6C8}|Asistencia.Services\\Solicitud.Services.csproj|solutionrelative:asistencia.services\\historial\\historialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9313D5A-D4DB-4EB8-B49C-60B01F2C15E2}|Asistencia.WebAPI\\Solicitud.WebAPI.csproj|e:\\prueba\\asistencia.webapi\\controllers\\historialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9313D5A-D4DB-4EB8-B49C-60B01F2C15E2}|Asistencia.WebAPI\\Solicitud.WebAPI.csproj|solutionrelative:asistencia.webapi\\controllers\\historialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9313D5A-D4DB-4EB8-B49C-60B01F2C15E2}|Asistencia.WebAPI\\Solicitud.WebAPI.csproj|e:\\prueba\\asistencia.webapi\\controllers\\solicitudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9313D5A-D4DB-4EB8-B49C-60B01F2C15E2}|Asistencia.WebAPI\\Solicitud.WebAPI.csproj|solutionrelative:asistencia.webapi\\controllers\\solicitudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA22F5-85CE-4A0A-AA46-F292FA4E1548}|Asistencia.Repository\\Solicitud.Repository.csproj|e:\\prueba\\asistencia.repository\\usuario\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA22F5-85CE-4A0A-AA46-F292FA4E1548}|Asistencia.Repository\\Solicitud.Repository.csproj|solutionrelative:asistencia.repository\\usuario\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5230096A-C2AB-46B2-8C41-808FE6D6583F}|Asistencia.DTO\\Solicitud.DTO.csproj|e:\\prueba\\asistencia.dto\\usuario\\autenticarrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5230096A-C2AB-46B2-8C41-808FE6D6583F}|Asistencia.DTO\\Solicitud.DTO.csproj|solutionrelative:asistencia.dto\\usuario\\autenticarrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E0EBC1E-EC9B-4E06-87C7-21B65475AC99}|Asistencia.Application\\Solicitud.Application.csproj|e:\\prueba\\asistencia.application\\usuario\\usuarioapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E0EBC1E-EC9B-4E06-87C7-21B65475AC99}|Asistencia.Application\\Solicitud.Application.csproj|solutionrelative:asistencia.application\\usuario\\usuarioapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5230096A-C2AB-46B2-8C41-808FE6D6583F}|Asistencia.DTO\\Solicitud.DTO.csproj|e:\\prueba\\asistencia.dto\\usuario\\autenticarresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5230096A-C2AB-46B2-8C41-808FE6D6583F}|Asistencia.DTO\\Solicitud.DTO.csproj|solutionrelative:asistencia.dto\\usuario\\autenticarresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9313D5A-D4DB-4EB8-B49C-60B01F2C15E2}|Asistencia.WebAPI\\Solicitud.WebAPI.csproj|e:\\prueba\\asistencia.webapi\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9313D5A-D4DB-4EB8-B49C-60B01F2C15E2}|Asistencia.WebAPI\\Solicitud.WebAPI.csproj|solutionrelative:asistencia.webapi\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9313D5A-D4DB-4EB8-B49C-60B01F2C15E2}|Asistencia.WebAPI\\Solicitud.WebAPI.csproj|e:\\prueba\\asistencia.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9313D5A-D4DB-4EB8-B49C-60B01F2C15E2}|Asistencia.WebAPI\\Solicitud.WebAPI.csproj|solutionrelative:asistencia.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9313D5A-D4DB-4EB8-B49C-60B01F2C15E2}|Asistencia.WebAPI\\Solicitud.WebAPI.csproj|e:\\prueba\\asistencia.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E9313D5A-D4DB-4EB8-B49C-60B01F2C15E2}|Asistencia.WebAPI\\Solicitud.WebAPI.csproj|solutionrelative:asistencia.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9313D5A-D4DB-4EB8-B49C-60B01F2C15E2}|Asistencia.WebAPI\\Solicitud.WebAPI.csproj|e:\\prueba\\asistencia.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E9313D5A-D4DB-4EB8-B49C-60B01F2C15E2}|Asistencia.WebAPI\\Solicitud.WebAPI.csproj|solutionrelative:asistencia.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{214414F8-CECE-4F6F-86E8-D13EF475E6C8}|Asistencia.Services\\Solicitud.Services.csproj|e:\\prueba\\asistencia.services\\usuario\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{214414F8-CECE-4F6F-86E8-D13EF475E6C8}|Asistencia.Services\\Solicitud.Services.csproj|solutionrelative:asistencia.services\\usuario\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCE4656F-665B-4E7C-912D-1D77F9C3FDF7}|Asistencia.Abstractions\\Solicitud.Abstractions.csproj|e:\\prueba\\asistencia.abstractions\\iapplication\\iusuarioapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCE4656F-665B-4E7C-912D-1D77F9C3FDF7}|Asistencia.Abstractions\\Solicitud.Abstractions.csproj|solutionrelative:asistencia.abstractions\\iapplication\\iusuarioapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HistorialRequest.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.DTO\\Historial\\HistorialRequest.cs",
+              "RelativeDocumentMoniker": "Asistencia.DTO\\Historial\\HistorialRequest.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.DTO\\Historial\\HistorialRequest.cs",
+              "RelativeToolTip": "Asistencia.DTO\\Historial\\HistorialRequest.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T15:54:21.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HistorialService.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.Services\\Historial\\HistorialService.cs",
+              "RelativeDocumentMoniker": "Asistencia.Services\\Historial\\HistorialService.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.Services\\Historial\\HistorialService.cs",
+              "RelativeToolTip": "Asistencia.Services\\Historial\\HistorialService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T08:50:46.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HistorialController.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.WebAPI\\Controllers\\HistorialController.cs",
+              "RelativeDocumentMoniker": "Asistencia.WebAPI\\Controllers\\HistorialController.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.WebAPI\\Controllers\\HistorialController.cs",
+              "RelativeToolTip": "Asistencia.WebAPI\\Controllers\\HistorialController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T08:50:40.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HistorialResponse.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.DTO\\Historial\\HistorialResponse.cs",
+              "RelativeDocumentMoniker": "Asistencia.DTO\\Historial\\HistorialResponse.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.DTO\\Historial\\HistorialResponse.cs",
+              "RelativeToolTip": "Asistencia.DTO\\Historial\\HistorialResponse.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T08:49:40.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SolicitudRepository.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.Repository\\Solicitud\\SolicitudRepository.cs",
+              "RelativeDocumentMoniker": "Asistencia.Repository\\Solicitud\\SolicitudRepository.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.Repository\\Solicitud\\SolicitudRepository.cs",
+              "RelativeToolTip": "Asistencia.Repository\\Solicitud\\SolicitudRepository.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAuwGUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T06:15:35.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SolicitudResponse.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.DTO\\Solicitud\\SolicitudResponse.cs",
+              "RelativeDocumentMoniker": "Asistencia.DTO\\Solicitud\\SolicitudResponse.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.DTO\\Solicitud\\SolicitudResponse.cs",
+              "RelativeToolTip": "Asistencia.DTO\\Solicitud\\SolicitudResponse.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T05:13:00.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.WebAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Asistencia.WebAPI\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\prueba\\Asistencia.WebAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Asistencia.WebAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-28T03:07:06.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "Asistencia.WebAPI\\appsettings.json",
+              "ToolTip": "E:\\prueba\\Asistencia.WebAPI\\appsettings.json",
+              "RelativeToolTip": "Asistencia.WebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-28T03:06:26.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SolicitudController.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.WebAPI\\Controllers\\SolicitudController.cs",
+              "RelativeDocumentMoniker": "Asistencia.WebAPI\\Controllers\\SolicitudController.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.WebAPI\\Controllers\\SolicitudController.cs",
+              "RelativeToolTip": "Asistencia.WebAPI\\Controllers\\SolicitudController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T01:34:38.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.Services\\Usuario\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "Asistencia.Services\\Usuario\\UsuarioService.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.Services\\Usuario\\UsuarioService.cs",
+              "RelativeToolTip": "Asistencia.Services\\Usuario\\UsuarioService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T01:34:32.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AutenticarRequest.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.DTO\\Usuario\\AutenticarRequest.cs",
+              "RelativeDocumentMoniker": "Asistencia.DTO\\Usuario\\AutenticarRequest.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.DTO\\Usuario\\AutenticarRequest.cs",
+              "RelativeToolTip": "Asistencia.DTO\\Usuario\\AutenticarRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T01:34:05.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AutenticarResponse.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.DTO\\Usuario\\AutenticarResponse.cs",
+              "RelativeDocumentMoniker": "Asistencia.DTO\\Usuario\\AutenticarResponse.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.DTO\\Usuario\\AutenticarResponse.cs",
+              "RelativeToolTip": "Asistencia.DTO\\Usuario\\AutenticarResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T01:31:12.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IUsuarioApplication.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.Abstractions\\IApplication\\IUsuarioApplication.cs",
+              "RelativeDocumentMoniker": "Asistencia.Abstractions\\IApplication\\IUsuarioApplication.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.Abstractions\\IApplication\\IUsuarioApplication.cs",
+              "RelativeToolTip": "Asistencia.Abstractions\\IApplication\\IUsuarioApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T01:26:00.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsuarioApplication.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.Application\\Usuario\\UsuarioApplication.cs",
+              "RelativeDocumentMoniker": "Asistencia.Application\\Usuario\\UsuarioApplication.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.Application\\Usuario\\UsuarioApplication.cs",
+              "RelativeToolTip": "Asistencia.Application\\Usuario\\UsuarioApplication.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T01:19:20.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Asistencia.WebAPI\\Program.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.WebAPI\\Program.cs",
+              "RelativeToolTip": "Asistencia.WebAPI\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T23:50:00.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.WebAPI\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Asistencia.WebAPI\\Controllers\\UsuarioController.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.WebAPI\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "Asistencia.WebAPI\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T23:32:27.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "E:\\prueba\\Asistencia.Repository\\Usuario\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Asistencia.Repository\\Usuario\\UsuarioRepository.cs",
+              "ToolTip": "E:\\prueba\\Asistencia.Repository\\Usuario\\UsuarioRepository.cs",
+              "RelativeToolTip": "Asistencia.Repository\\Usuario\\UsuarioRepository.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAB0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T22:30:45.082Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
